@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+env/
+
+# Node
+node_modules/
+dist/
+
+# Local runtime data
+backend/mysql-local/data/
+backend/uploads/
+react-app/uploads/
+*.log
+
+# Environment / deployment
+.vscode/
+.vercel/
+.env
+.env.*
+*.local
