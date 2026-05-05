@@ -1,0 +1,13 @@
+# Exclude local virtual envs and large local data from upload
+.venv/
+backend/.venv/
+backend/mysql-local/
+backend/mysql-local/data/
+backend/uploads/
+react-app/node_modules/
+node_modules/
+.git/
+*.log
+*.pid
+binlog.*
+*.sql
